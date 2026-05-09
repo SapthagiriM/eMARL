@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+.DS_Store
+.venv/
+venv/
+env/
+results/
+figures/
+*.json
+*.png
+*.pdf
+*.eps
+
